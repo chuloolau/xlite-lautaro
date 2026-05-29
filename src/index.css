@@ -28,8 +28,8 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
-  background: #fafaf7;
-  color: #0b1a2c;
+  background: #0a0a0a;
+  color: #ffffff;
   overflow-x: hidden;
 }
 
